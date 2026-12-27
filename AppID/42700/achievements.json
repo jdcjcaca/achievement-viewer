@@ -1,0 +1,66 @@
+{
+  "SP_LVL_CREEK1_KNIFING": {
+    "earned": true,
+    "earned_time": 1772369468
+  },
+  "SP_LVL_CUBA_CASTRO_ONESHOT": {
+    "earned": true,
+    "earned_time": 1753103608
+  },
+  "SP_LVL_HUECITY_AIRSUPPORT": {
+    "earned": true,
+    "earned_time": 1772323724
+  },
+  "SP_LVL_HUECITY_DRAGON": {
+    "earned": true,
+    "earned_time": 1772323233
+  },
+  "SP_LVL_RIVER_TARGETS": {
+    "earned": true,
+    "earned_time": 1772370351
+  },
+  "SP_WIN_CUBA": {
+    "earned": true,
+    "earned_time": 1753104731
+  },
+  "SP_WIN_FLASHPOINT": {
+    "earned": true,
+    "earned_time": 1772321604
+  },
+  "SP_WIN_FULLAHEAD": {
+    "earned": true,
+    "earned_time": 1772369075
+  },
+  "SP_WIN_HUE_CITY": {
+    "earned": true,
+    "earned_time": 1772324061
+  },
+  "SP_WIN_INTERROGATION_ESCAPE": {
+    "earned": true,
+    "earned_time": 1772377901
+  },
+  "SP_WIN_KHE_SANH": {
+    "earned": true,
+    "earned_time": 1772323104
+  },
+  "SP_WIN_KOWLOON": {
+    "earned": true,
+    "earned_time": 1772367727
+  },
+  "SP_WIN_PENTAGON": {
+    "earned": true,
+    "earned_time": 1753106338
+  },
+  "SP_WIN_RIVER": {
+    "earned": true,
+    "earned_time": 1772370816
+  },
+  "SP_WIN_UNDERWATERBASE": {
+    "earned": true,
+    "earned_time": 1772386399
+  },
+  "SP_WIN_VORKUTA": {
+    "earned": true,
+    "earned_time": 1753106034
+  }
+}
