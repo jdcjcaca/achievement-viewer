@@ -1,0 +1,22 @@
+{
+  "ACH_C1": {
+    "earned": true,
+    "earned_time": 1776378682
+  },
+  "ACH_C2": {
+    "earned": true,
+    "earned_time": 1796563934
+  },
+  "ACH_FIRSTLAW": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_NOT_W_GUN": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_PROLOGUE": {
+    "earned": true,
+    "earned_time": 1776375266
+  }
+}
