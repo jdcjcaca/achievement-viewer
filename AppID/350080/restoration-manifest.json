@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "appId": "350080",
+  "achievementFormat": "json",
+  "achievementSourcePath": "%LOCALAPPDATA%\\AchievementSync\\metadata\\350080\\achievements.json",
+  "achievementSourceName": "achievements.json",
+  "saves": [],
+  "repositoryFolder": "AppID/350080"
+}
