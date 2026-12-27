@@ -1,0 +1,142 @@
+{
+  "AMMO_TOSS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CHAIN_SMOKE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "DRAG": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "FOCUS": {
+    "earned": true,
+    "earned_time": 1765829782
+  },
+  "GRENADE_TOSS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "LEVEL_1": {
+    "earned": true,
+    "earned_time": 1765820141
+  },
+  "LEVEL_10": {
+    "earned": true,
+    "earned_time": 1765910651
+  },
+  "LEVEL_10A": {
+    "earned": true,
+    "earned_time": 1765901206
+  },
+  "LEVEL_11": {
+    "earned": true,
+    "earned_time": 1765915796
+  },
+  "LEVEL_11A": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "LEVEL_1A": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "LEVEL_2": {
+    "earned": true,
+    "earned_time": 1765822049
+  },
+  "LEVEL_2A": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "LEVEL_3": {
+    "earned": true,
+    "earned_time": 1765823284
+  },
+  "LEVEL_3A": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "LEVEL_4": {
+    "earned": true,
+    "earned_time": 1765824703
+  },
+  "LEVEL_4A": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "LEVEL_5": {
+    "earned": true,
+    "earned_time": 1765829980
+  },
+  "LEVEL_5A": {
+    "earned": true,
+    "earned_time": 1765829165
+  },
+  "LEVEL_6": {
+    "earned": true,
+    "earned_time": 1765832626
+  },
+  "LEVEL_6A": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "LEVEL_7": {
+    "earned": true,
+    "earned_time": 1765834846
+  },
+  "LEVEL_7A": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "LEVEL_8": {
+    "earned": true,
+    "earned_time": 1765836195
+  },
+  "LEVEL_8A": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "LEVEL_9": {
+    "earned": true,
+    "earned_time": 1765895171
+  },
+  "LEVEL_9A": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "MEDKIT_TOSS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "MEMENTOS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "MOVEMENT": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "PROTECTOR": {
+    "earned": true,
+    "earned_time": 1765834825
+  },
+  "RESCUER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SMOKE_TOSS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SURRENDER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "VETERAN": {
+    "earned": false,
+    "earned_time": 0
+  }
+}
