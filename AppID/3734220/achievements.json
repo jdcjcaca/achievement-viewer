@@ -1,0 +1,190 @@
+{
+  "ACH_ARCHETYPE_ALL": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ARCHETYPE_BOKOR": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ARCHETYPE_DEADEYE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ARCHETYPE_HUNTER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ARCHETYPE_REVEREND": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ARCHETYPE_SHERIFF": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ARCHETYPE_WARRIOR": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_BOSS_BLACK_RIDER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_BOSS_DEMONIC_TRAIN": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_BOSS_EYE_ANGEL": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_BOSS_HUNTER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_BOSS_HUNTER_REUNITE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_BOSS_MARIE_LAVEAU": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_BOSS_SHAPESHIFTER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_BOSS_WIDOW": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_CHALLENGE_BOKOR": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_CHALLENGE_CURSED_BOSS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_CHALLENGE_DEADEYE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_CHALLENGE_DEADLY_PARRY": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_CHALLENGE_HIT_IN_AIR": {
+    "earned": true,
+    "earned_time": 1798753391
+  },
+  "ACH_CHALLENGE_HUNTER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_CHALLENGE_ILLUSION_KILL_FIRST": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_CHALLENGE_ILLUSION_KILL_GAME": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_CHALLENGE_ILLUSION_KILL_LOCATION": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_CHALLENGE_LONG_RICOCHET": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_CHALLENGE_MELEE_KILL_AXEMANS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_CHALLENGE_REVEREND": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_CHALLENGE_SHERIFF": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_CHALLENGE_SINGLE_DAMAGE_HIGH": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_CHALLENGE_WARRIOR": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_COLLECT_CODEX_PAGES": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_COLLECT_GUNS_FOUND": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_COLLECT_GUNS_MODIFICATION": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_COLLECT_TALISMANS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ENDING_ASCENSION": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ENDING_DAMNATION": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ENDING_GOD_MACHINE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ENDING_REDEMPTION": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_MP_COOP_REVIVE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_MP_KILL_INVADER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_MP_MESSAGE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_REACH_COMPLETE_TUTORIAL": {
+    "earned": true,
+    "earned_time": 1798738694
+  },
+  "ACH_REACH_DR_BROWN": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_REACH_HANGMAN": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_REACH_SECOND_DEATH": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_REACH_VICTORS_ROOM": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_SHERIFF_PROPER_SENDOFF": {
+    "earned": false,
+    "earned_time": 0
+  }
+}
